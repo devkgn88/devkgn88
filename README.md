@@ -35,7 +35,6 @@ Terraform 기반 IaC, Kubernetes, GitOps, Docker를 활용한 자동화 환경 �
 - SQL 개발자  
 - 훈련교사 3급  
 - 리눅스마스터 2급  
-- eGovFrame 교육 수료
 
 ### ☁️ Portfolio Projects
 
